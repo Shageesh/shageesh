@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<style>
+    /* Global Styles */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: 'Segoe UI', sans-serif;
+    background:#f4f8fc;
+    color:#222;
+    line-height:1.6;
+}
+
+/* Navbar */
+
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:#0a192f;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:1000;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.logo{
+    color:#64ffda;
+    font-size:1.5rem;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#64ffda;
+}
+
+/* Hero */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:120px 10%;
+    background:linear-gradient(135deg,#0a192f,#112240);
+    color:white;
+}
+
+.hero-content{
+    flex:1;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero h1 span{
+    color:#64ffda;
+}
+
+.hero h2{
+    margin:15px 0;
+}
+
+.hero p{
+    max-width:600px;
+    margin-bottom:25px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#64ffda;
+    color:#0a192f;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+.hero-image{
+    flex:1;
+    display:flex;
+    justify-content:center;
+}
+
+.profile-placeholder{
+    width:280px;
+    height:280px;
+    border-radius:50%;
+    background:white;
+    color:#0a192f;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    box-shadow:0 0 30px rgba(100,255,218,.3);
+}
+
+/* Sections */
+
+.section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.2rem;
+    margin-bottom:50px;
+    color:#0a192f;
+}
+
+/* Cards */
+
+.card,
+.skill-card,
+.project-card,
+.contact-card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover,
+.skill-card:hover,
+.project-card:hover{
+    transform:translateY(-8px);
+}
+
+/* Skills */
+
+.skills-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill-card h3{
+    color:#0a192f;
+    margin-bottom:15px;
+}
+
+/* Projects */
+
+.project-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.tech{
+    margin-top:15px;
+    color:#0077ff;
+    font-weight:bold;
+}
+
+/* Services */
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* Contact */
+
+.contact-card{
+    max-width:700px;
+    margin:auto;
+}
+
+/* Footer */
+
+footer{
+    background:#0a192f;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.footer-links{
+    margin-top:10px;
+}
+
+.footer-links a{
+    color:#64ffda;
+    margin:0 10px;
+    text-decoration:none;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+
+    .hero h1{
+        font-size:2.2rem;
+    }
+
+    .profile-placeholder{
+        width:220px;
+        height:220px;
+    }
+}
+</style>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Shageesh M - Machine Learning Engineer Portfolio">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shageesh M | ML Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Shageesh M</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Shageesh M</span></h1>
+            <h2>Machine Learning Engineer | Python Developer</h2>
+            <p>
+                Passionate Machine Learning Engineer with experience in building
+                AI-powered applications, backend APIs, and data-driven solutions.
+            </p>
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+
+        <div class="hero-image">
+            <div class="profile-placeholder">
+                Profile Image
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="card">
+            <p>
+                I am a Machine Learning Engineer and Full Stack Developer with
+                strong expertise in Artificial Intelligence, Machine Learning,
+                Backend Development, and Data Analysis.
+            </p>
+
+            <p>
+                I specialize in developing intelligent applications,
+                scalable APIs, RAG systems, NLP solutions, and data-driven
+                software products.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+
+            <div class="skill-card">
+                <h3>Programming</h3>
+                <p>Python</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Backend</h3>
+                <p>FastAPI</p>
+                <p>Flask</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Frontend</h3>
+                <p>React</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Database</h3>
+                <p>MySQL</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Data Science</h3>
+                <p>NumPy</p>
+                <p>Pandas</p>
+                <p>Matplotlib</p>
+            </div>
+
+            <div class="skill-card">
+                <h3>Machine Learning</h3>
+                <p>Data Preprocessing</p>
+                <p>Model Training</p>
+                <p>RAG Applications</p>
+                <p>NLP</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="project-grid">
+
+            <div class="project-card">
+                <h3>Resume Analyzer</h3>
+
+                <p>
+                    AI-powered Resume Analyzer that extracts skills from resumes,
+                    matches candidate profiles, and provides recommendations.
+                </p>
+
+                <div class="tech">
+                    Python • FastAPI • NLP • Machine Learning
+                </div>
+            </div>
+
+            <div class="project-card">
+                <h3>Personal RAG Chatbot</h3>
+
+                <p>
+                    Retrieval-Augmented Generation chatbot that answers questions
+                    from custom documents using semantic search and embeddings.
+                </p>
+
+                <div class="tech">
+                    Python • FastAPI • RAG • LLMs
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+        <h2 class="section-title">Services</h2>
+
+        <div class="service-grid">
+            <div class="card">Machine Learning Solutions</div>
+            <div class="card">API Development</div>
+            <div class="card">Data Analysis</div>
+            <div class="card">AI Chatbot Development</div>
+            <div class="card">Model Deployment</div>
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+
+        <div class="card">
+            <h3>Bachelor's Degree</h3>
+            <p>Computer Science / Related Field</p>
+            <p>University Name</p>
+            <p>Year of Graduation</p>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-card">
+            <p>Email: yourmail@example.com</p>
+            <p>Phone: +91 XXXXX XXXXX</p>
+            <p>LinkedIn: linkedin.com/in/yourprofile</p>
+            <p>GitHub: github.com/yourusername</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Shageesh M. All Rights Reserved.</p>
+
+        <div class="footer-links">
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </footer>
+
+</body>
+</html>
